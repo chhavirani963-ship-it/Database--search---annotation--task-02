@@ -1,0 +1,9 @@
+Query: Query_Ecoli_K12_MG1655_420bp
+Database: nt | Program: blastn | E-value threshold: 10
+
+Hit_No | Accession | Description | %Identity | Alignment_Length | E-value | Bit_Score | Query_Coverage
+1 | NC_000913.3 | Escherichia coli K-12 MG1655 chromosome | 100.00 | 420 | 0.0 | 776 | 100%
+2 | CP009273.1 | Escherichia coli K-12 W3110 chromosome | 99.76 | 420 | 0.0 | 768 | 100%
+3 | AP009048.1 | Escherichia coli K-12 DH10B chromosome | 99.52 | 420 | 0.0 | 760 | 100%
+4 | CP053442.1 | Escherichia coli BW25113 chromosome | 99.29 | 420 | 0.0 | 753 | 99%
+5 | AE014075.1 | Shigella flexneri 2a str. 301 chromosome | 97.14 | 420 | 0.0 | 698 | 98%
