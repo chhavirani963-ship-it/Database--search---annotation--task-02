@@ -1,0 +1,6 @@
+Hit_No,Accession,Organism,Description,Percent_Identity,E_value,Query_Coverage_Percent,Interpretation
+1,NC_000913.3,Escherichia coli K-12 MG1655,Chromosome complete genome,100.00,0.0,100,Best hit - same strain as query
+2,CP009273.1,Escherichia coli K-12 W3110,Chromosome complete genome,99.76,0.0,100,Same subspecies - close relative
+3,AP009048.1,Escherichia coli K-12 DH10B,Chromosome complete genome,99.52,0.0,100,Same subspecies - close relative
+4,CP053442.1,Escherichia coli BW25113,Chromosome complete genome,99.29,0.0,99,Same species - close relative
+5,AE014075.1,Shigella flexneri 2a str. 301,Chromosome complete genome,97.14,0.0,98,Same family Enterobacteriaceae
