@@ -1,0 +1,14 @@
+Tool: BLASTN (NCBI BLAST)
+Program: blastn
+Database: nt (Nucleotide)
+Query: query.fasta (420 bp, E. coli K-12 MG1655, NC_000913.3)
+Expect threshold (E-value): 10
+Word size: 11
+Match/Mismatch scores: 2 / -3
+Gap Costs: Existence 5, Extension 2
+Max target sequences: 100
+Organism filter: None
+Query coverage filter: None
+Sort by: E-value (lowest first)
+Website: https://blast.ncbi.nlm.nih.gov
+Date: January 2027
